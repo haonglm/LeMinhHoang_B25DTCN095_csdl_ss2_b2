@@ -1,0 +1,18 @@
+create database users_management;
+use users_management;
+
+CREATE TABLE CUSTOMERS(
+	customerID INT primary key,
+    fullName varchar(100),
+    email varchar(100),
+    age INT
+
+);
+
+ALTER TABLE CUSTOMERS MODIFY COLUMN Email VARCHAR(100) NOT NULL UNIQUE;
+
+ALTER TABLE CUSTOMERS ADD CONSTRAINT CHK_Age CHECK (Age >= 0 AND Age <= 120);
+
+ALTER TABLE CUSTOMERS MODIFY COLUMN FullName VARCHAR(100) NOT NULL;
+
+ALTER TABLE CUSTOMERS MODIFY COLUMN CustomerID INT AUTO_INCREMENT;
